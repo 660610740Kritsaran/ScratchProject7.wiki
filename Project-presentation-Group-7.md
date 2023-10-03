@@ -23,22 +23,22 @@ Behind the scenes
 [ลิ้งค์เกมต้นแบบ](https://scratch.mit.edu/projects/870955924)
 [ลิ้งค์ดาวน์โหลดไฟล์เกม จาก Ai ฉบับสมบูรณ์](https://drive.google.com/file/d/1N1p-aqA7oGA96CqwqXAOjyh4XEYY4pks/view?usp=sharing)
 
-### สมาชิกและหน้าที่รับผิดชอบ (Project scratch > Project machine learning)
+### สมาชิกและหน้าที่รับผิดชอบ (Project scratch -> Project machine learning)
 กฤษฏิ์ศรัล กันติ๊บ  660610740
 Head programer
-> Project manager
-> Tester
+-> Project manager
+-> Tester
 พิธิวิท เนตรคำยวง  660610778
 Graphic designer
 Tester
-> Head Programer 
-> Tester 
+-> Head Programer 
+-> Tester 
 วรางคณา จิตวรางคณา  660610792
 Project manager
 Graphic support
-> Programer support
-> Graphic designer 
+-> Programer support
+-> Graphic designer 
 หทัยรัตน์ พรหมช่วย  660610804
 Programer support Designer support
-> Programer  support
-> Tester
+-> Programer  support
+-> Tester
