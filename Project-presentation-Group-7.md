@@ -5,7 +5,8 @@
 [ลิ้งค์เกมฉบับบสมบูรณ์](https://scratch.mit.edu/projects/897685293)
 [ลิ้งค์นำเสนอแคนวา 1](https://www.canva.com/design/DAFs4yyQQgs/0aS44vtNRXuWfzzZYD6UmA/edit)
 [ลิ้งค์นำเสนอแคนวา 2](https://www.canva.com/design/DAFtT2z2p-k/8jTDNFtSOog9lGo6Aa1FEA/edit)
-1) Wednesday Night New Jeans
+
+Wednesday Night New Jeans
 โปรเจค "Wednesday Night New Jeans" เกมเล่นคนเดียวที่ไม่เดียวดาย เพลิดเพลินไปกับเสียงเพลงและตัวละครสุดน่ารักจากวงเกิร์ลกรุ๊ปน้องใหม่ไฟแรงอย่างวง New Jeans เลือกตัวละครที่คุณชื่นชอบ ซึ่งการเลือกตัวละครนั้นมีผลต่อคะแนน จากนั้นเลือกเพลงจังหวะโดนใจ แล้วไปเริ่มกันเลย!!? กดลูกศรให้ตรงกับจังหวะตามลำดับที่ปรากฏบนหน้าจอ ยิ่งกดติดต่อกันติดได้คะแนนคอมโบมาก หากคุณเกิดพลาดกดไม่ทันละก็คอมโบที่สะสมมาก็จะเริ่มนับใหม่และคุณมี 3 โอกาสในการพลาด ลองเล่นได้แล้ววันนี้
 [ลิ้งค์เกม](https://scratch.mit.edu/projects/897685293)
 
@@ -28,16 +29,19 @@ Behind the scenes
 Head programer
 -> Project manager
 -> Tester
+
 พิธิวิท เนตรคำยวง  660610778
 Graphic designer
 Tester
 -> Head Programer 
 -> Tester 
+
 วรางคณา จิตวรางคณา  660610792
 Project manager
 Graphic support
 -> Programer support
 -> Graphic designer 
+
 หทัยรัตน์ พรหมช่วย  660610804
 Programer support Designer support
 -> Programer  support
