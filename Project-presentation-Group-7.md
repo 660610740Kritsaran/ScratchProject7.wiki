@@ -59,4 +59,4 @@ Programer support Designer support
 -> Programer  support
 -> Tester
 
-![https://drive.google.com/file/d/1XNeMaFnXZwWhY8IvT8YMyj9hfveSQLV6/view?usp=sharing](Member picture)
+![Member picture](https://drive.google.com/file/d/1XNeMaFnXZwWhY8IvT8YMyj9hfveSQLV6/view?usp=sharing)
